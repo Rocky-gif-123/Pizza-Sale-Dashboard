@@ -57,13 +57,13 @@ These apply to **Classic pizzas, 3–15 March 2015**.
 ## Screenshots
 
 ### Home
-![Home page](Home_Page_of_Dashboard.png)
+![Home page](Home%20Page%20of%20Dashboard.png)
 
 ### Data Insights
-![Data insights page](Data_Insight_page.png)
+![Data insights page](Data%20Insight%20page.png)
 
 ### Total Revenue
-![Total revenue page](Total_Revenue_Page.png)
+![Total revenue page](Total%20Revenue%20Page.png)
 
 ### Performance
-![Performance page](Performance_Page.png)
+![Performance page](Performance%20Page.png)
