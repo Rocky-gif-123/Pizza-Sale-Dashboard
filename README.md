@@ -2,8 +2,6 @@
 
 An interactive Power BI dashboard for exploring pizza sales by category, size, product and date.
 
-**Author:** Bhaven Chaudhari
-
 ## Short Description
 
 This dashboard turns pizza order data into clear KPIs, revenue breakdowns and product rankings. It helps managers and analysts see what sells, what earns the most and what lags behind.
